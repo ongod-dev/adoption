@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everlasting Bonds | Premier US Adoption Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Playfair pour le luxe, Inter pour la lisibilité -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="logo">Everlasting<span>Bonds</span></a>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#process">Adoption Process <i class="fas fa-chevron-down"></i></a>
+                </li>
+                <li><a href="#waiting">Waiting Children</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="btn-header">Start Application</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">Licensed in 50 States</span>
+                <h1>Every Child Deserves a <span class="highlight">Forever Home.</span></h1>
+                <p>We provide compassionate, ethical, and professional adoption services. Whether you are a birth parent or an adoptive family, we walk with you every step of the way.</p>
+                <div class="hero-actions">
+                    <a href="#process" class="btn-primary">View the Journey</a>
+                    <a href="#contact" class="btn-secondary">Talk to a Specialist</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="photo1.jpg" alt="Happy family">
+                <div class="floating-card">
+                    <i class="fas fa-heart"></i>
+                    <span>500+ Families Created</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Path to Your Child</h2>
+                <p>Navigating US adoption laws can be complex. We make it simple.</p>
+            </div>
+            
+            <div class="process-steps">
+                <!-- Step 1 -->
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <h3>Orientation & Home Study</h3>
+                    <p>We begin with a thorough background check and home evaluation to ensure safety and readiness, as required by US state laws.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <h3>Matching Process</h3>
+                    <p>Our specialists work to connect birth parents with adoptive families based on shared values and preferences.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <h3>Placement & Finalization</h3>
+                    <p>After placement, we provide post-placement visits until the adoption is legally finalized in court.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact">
+        <div class="container impact-flex">
+            <div class="stat-item">
+                <h3>15+</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Legal Transparency</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Support Access</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Detailed Info -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2>Get in Touch Today</h2>
+                <p>Have questions about costs, timelines, or international programs? Our counselors are available for a free, confidential consultation.</p>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> </li>
+                    <li><i class="fas fa-phone"></i></li>
+                    <li><i class="fas fa-envelope"></i> </li>
+                </ul>
+            </div>
+            <form class="main-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <select>
+                    <option>I am a Prospective Adoptive Parent</option>
+                    <option>I am a Birth Parent</option>
+                    <option>Other Inquiry</option>
+                </select>
+                <textarea placeholder="Tell us your story..."></textarea>
+                <button type="submit" class="btn-submit">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h3>EverlastingBonds</h3>
+                <p>A Hague-Accredited non-profit organization dedicated to the well-being of children worldwide.</p>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">State Licensing</a></li>
+                    <li><a href="#">Financial Reports</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
